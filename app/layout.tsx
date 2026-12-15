@@ -157,6 +157,7 @@ export default function RootLayout({
       <body>
         {children}
         <LocalBusinessSchema />
+        <script defer src="/_vercel/insights/script.js"></script>
       </body>
     </html>
   );
